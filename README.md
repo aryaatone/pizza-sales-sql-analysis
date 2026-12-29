@@ -22,5 +22,4 @@ JOINs, GROUP BY, aggregate functions, ORDER BY, LIMIT and time functions.
 - Keep all four categories, since each contributes a large share.
 - Test XL on a few popular pizzas before deciding whether to expand or drop it.
 
-## Credits
-Based on a [YouTube tutorial](https://www.youtube.com/watch?v=zZpMvAedh_E), with [this dataset](https://github.com/Ayushi0214/pizza-sales---SQL). I added a check on size availability and the recommendations.
+Data and questions from a public tutorial project
